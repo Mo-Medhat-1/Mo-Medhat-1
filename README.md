@@ -1,5 +1,5 @@
 
-# Hi 👋, I'm Mohamed Medhat
+# Hi, I'm Mohamed Medhat 👋
 
 <h3 align="center">
   AI Engineer | Machine Learning | Generative AI
@@ -20,27 +20,27 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
-🎓 **Bachelor of Computer Science and Artificial Intelligence** graduate from Beni-Suef National University.
+Computer Science and Artificial Intelligence graduate from Beni-Suef National University.
 
-🤖 AI Engineer with hands-on experience in **Machine Learning, Deep Learning, Generative AI, and NLP**.
+AI Engineer with hands-on experience in Machine Learning, Deep Learning, Generative AI, and NLP.
 
-💡 Interested in developing intelligent solutions using LLMs, RAG, Prompt Engineering, and Computer Vision.
+Interested in building practical AI solutions using LLMs, RAG, Prompt Engineering, and Computer Vision.
 
-📊 Experienced in data preprocessing, exploratory data analysis (EDA), and building Power BI dashboards.
+Experienced in data preprocessing, exploratory data analysis (EDA), and developing Power BI dashboards.
 
-💻 Interested in developing AI-powered applications and integrating AI capabilities into real-world software systems.
+I also have experience integrating AI capabilities into software applications using technologies such as .NET, React, and SQL Server.
 
-🌍 **Portfolio:** [mo-medhat.vercel.app](https://mo-medhat.vercel.app/)
+**Portfolio:** [mo-medhat.vercel.app](https://mo-medhat.vercel.app/)
 
 ---
 
-## ⚙️ Technical Skills
+## Technical Skills
 
-### 🤖 Machine Learning & Deep Learning
+### Machine Learning & Deep Learning
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
@@ -48,9 +48,9 @@
   <img src="https://img.shields.io/badge/CNNs-00599C?style=for-the-badge" alt="CNNs" />
 </p>
 
-### 🧠 Generative AI & NLP
+### Generative AI & NLP
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/LLMs-2D3748?style=for-the-badge" alt="LLMs" />
   <img src="https://img.shields.io/badge/RAG-412991?style=for-the-badge" alt="RAG" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
@@ -59,18 +59,18 @@
   <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge" alt="Computer Vision" />
 </p>
 
-### 📊 Data Science & Analysis
+### Data Science & Analysis
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
-### 💻 Software & Tools
+### Software & Tools
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
@@ -83,9 +83,9 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🧠 MotivAI – AI-Powered Personal Development Platform
+### MotivAI – AI-Powered Personal Development Platform
 
 **Graduation Project | Excellent Grade**
 
@@ -99,7 +99,7 @@ An AI-powered personal development platform designed to help users achieve their
 
 **Tech Stack:** Python, Machine Learning, NLP, .NET, React, SQL Server.
 
-<p align="center">
+<p>
   <a href="https://motiv-ai-platform.vercel.app/">
     <img src="https://img.shields.io/badge/Platform-Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="MotivAI Platform" />
   </a>
@@ -111,9 +111,7 @@ An AI-powered personal development platform designed to help users achieve their
   </a>
 </p>
 
----
-
-### 🛒 E-commerce Generative AI Assistant
+### E-commerce Generative AI Assistant
 
 **DEPI Capstone Project**
 
@@ -126,15 +124,13 @@ A RAG-based AI chatbot that allows users to search for products using natural la
 
 **Tech Stack:** Python, FastAPI, Gradio, FAISS, Sentence-Transformers, Groq LLM API, Docker.
 
-<p align="center">
+<p>
   <a href="https://huggingface.co/spaces/Mo-Medhat/ecommerce-ai-assistant">
     <img src="https://img.shields.io/badge/Live_Demo-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="E-commerce AI Assistant Demo" />
   </a>
 </p>
 
----
-
-### 🗺️ AI Roadmap Generator
+### AI Roadmap Generator
 
 An AI-powered service that transforms users' goals, interests, and technical backgrounds into structured, personalized learning roadmaps.
 
@@ -145,7 +141,7 @@ An AI-powered service that transforms users' goals, interests, and technical bac
 
 **Tech Stack:** Python, Generative AI, NLP, Hugging Face.
 
-<p align="center">
+<p>
   <a href="https://huggingface.co/spaces/Mo-Medhat/roadmap-generator">
     <img src="https://img.shields.io/badge/Live_Demo-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="AI Roadmap Generator Demo" />
   </a>
@@ -153,7 +149,7 @@ An AI-powered service that transforms users' goals, interests, and technical bac
 
 ---
 
-## 💼 Experience
+## Experience
 
 ### Freelance Data Analyst | Independent Projects
 
@@ -166,17 +162,19 @@ An AI-powered service that transforms users' goals, interests, and technical bac
 
 ---
 
-## 🎓 Internships & Training
+## Internships & Training
 
-**AI & Data Science – Generative AI Professional | DEPI**  
+### AI & Data Science – Generative AI Professional | DEPI
+
 <sub>November 2025 – July 2026</sub>
 
-- Professional training in Generative AI, ML, DL, NLP, and Computer Vision.
+- Professional training in Generative AI, Machine Learning, Deep Learning, NLP, and Computer Vision.
 - Hands-on experience with LLMs, GANs, and Hugging Face.
 - Applied Prompt Engineering and Python-based ML workflows.
 - Developed a RAG-based E-commerce AI Chatbot as a capstone project.
 
-**Data Analysis Trainee | National Telecommunication Institute (NTI)**  
+### Data Analysis Trainee | National Telecommunication Institute (NTI)
+
 <sub>August 2025 – October 2025</sub>
 
 - Training in Data Analysis, SQL, data cleaning, and visualization.
@@ -184,12 +182,14 @@ An AI-powered service that transforms users' goals, interests, and technical bac
 
 ---
 
-## 🏆 Leadership & Volunteering
+## Leadership & Volunteering
 
-**Mentor | IEEE Beni-Suef Student Branch**  
+### Mentor | IEEE Beni-Suef Student Branch
+
 <sub>September 2026 – Present</sub>
 
-**Secretary – High Board Officer | IEEE Beni-Suef Student Branch**  
+### Secretary – High Board Officer | IEEE Beni-Suef Student Branch
+
 <sub>March 2024 – September 2026</sub>
 
 - Led branch-wide documentation, reporting, and administration across approximately 15 committees and 200 members.
@@ -198,7 +198,7 @@ An AI-powered service that transforms users' goals, interests, and technical bac
 
 ---
 
-## 📜 Certificates
+## Certificates
 
 - AI & Data Science – Generative AI Professional | DEPI.
 - Data Analysis Skills for the Freelance Professional | NTI.
@@ -207,11 +207,10 @@ An AI-powered service that transforms users' goals, interests, and technical bac
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Mo-Medhat-1&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mo-Medhat-1&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -220,7 +219,7 @@ An AI-powered service that transforms users' goals, interests, and technical bac
 
 ---
 
-## 📫 Connect with Me
+## Connect with Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/m0-medhat/">
@@ -234,8 +233,6 @@ An AI-powered service that transforms users' goals, interests, and technical bac
   </a>
 </p>
 
----
-
 <p align="center">
-  <b>🔥 Building AI systems that solve real-world problems — not just models that run.</b>
+  <b>Building AI systems that solve real-world problems.</b>
 </p>
